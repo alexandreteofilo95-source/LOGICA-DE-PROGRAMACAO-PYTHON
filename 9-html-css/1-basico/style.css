@@ -1,0 +1,31 @@
+/*ZERAR CONFIGURAÇÃO DO NAVEGADOR */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lucida Sans';
+    font-size: 15px;
+    color: black;
+}
+
+h1 {
+    color: red;
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.paragrafo-1 {
+    color: blue;
+    font-family: Verdana;
+
+}
+
+a {
+    display: block;
+    color: brown;
+    text-decoration: none;
+    margin: 5px;
+}
