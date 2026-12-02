@@ -8,7 +8,18 @@
 body {
     font-family: 'Lucida Sans';
     font-size: 15px;
-    color: black;
+    color: rgb(0, 0, 0);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.body-pagina-1 {
+    background-image: url(https://img.magnific.com/free-photo/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner_1258-54587.jpg?semt=ais_hybrid&w=740&q=80);
+}
+
+.body-pagina-2 {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDE8FIjwrcOWs425YtL2RQWrVd-tlw5-inJu0co5niDUFCMytkmdUh37UW&s=10);
 }
 
 h1 {
@@ -28,4 +39,11 @@ a {
     color: brown;
     text-decoration: none;
     margin: 5px;
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    color: red;
 }
