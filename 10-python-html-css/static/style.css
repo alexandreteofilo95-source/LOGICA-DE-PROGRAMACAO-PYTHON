@@ -1,0 +1,23 @@
+/* ZERA A CONFIGURAÇÃO DO NAVEGADOR*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+/* MUDA SOMENTE O TITULO */
+h1 {
+    font-size: 40px;
+    font-family: arial;
+    color: blue;
+
+}
+
+/* MUDA SO O PARAGRAFO*/
+
+p {
+    font-size: 14px;   
+    color: black;
+
+}
