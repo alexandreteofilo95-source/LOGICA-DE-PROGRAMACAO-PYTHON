@@ -8,9 +8,13 @@ app = Flask(__name__)
 def home():
     return render_template('index.html')
 
-@app.route('Sobre')
-def home():
-    return render_template('index.html')
+@app.route('/sobre')
+def sobre():
+    return render_template('sobre.html')
+
+@app.route('/servicos')
+def servicos ():
+    return render_template('servicos.html')
 
 #FUNÇÃO PARA EXECUTAR O ARQUIVO PYTHON(app.py)
 if __name__ == '__main__':

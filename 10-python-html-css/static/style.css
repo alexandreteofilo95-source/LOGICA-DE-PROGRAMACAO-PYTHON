@@ -21,3 +21,24 @@ p {
     color: black;
 
 }
+
+body {
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.body-index {
+background-image: url(./img/bg-index.jpg);
+}
+
+.body-servicos {
+    background-image: url(./img/bg-servicos.jpg);
+}
+
+.body-sobre {
+    background-image: url(./img/bg-sobre.jpg);
+}
