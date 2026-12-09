@@ -1,0 +1,63 @@
+/* reset do navegardor*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    text-align: center;
+    position: 15px;
+    width: 100%;
+    bottom: 0;
+}
+h1 {
+    color: black;
+    text-align: center;
+    font-size: 40px;
+    font-family: Courier New
+} 
+img {
+    display: flex;
+    max-width: 50%;
+    margin: 5px auto;
+    
+}
+.img-1 {
+    max-width: 30px;
+}
+p {
+    text-align: center;
+    font-size: 15px;
+    color: black;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    bottom: 0;
+}
+
+nav {
+    text-align: center;
+    position: 15px;
+    width: 100%;
+    bottom: 0;
+}
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.body-index {
+    background-image: url('../static/img/fundo.jpg');
+}
+.body-sobre {
+    background-image: url('../static/img/bg-fundo-sobre.index.png');
+}
+
